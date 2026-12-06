@@ -24,6 +24,15 @@ const cases = [
     artikel: { text: "So arbeiten wir: Recruiting mit System", href: "/recruiting-mit-system/" }
   },
   {
+    id: "zwei-stellen", rubrik: "Verantwortung übernehmen", tag: "Recruiting",
+    titel: "Zwei Stellen in acht Wochen besetzt – Recruiting übergeben",
+    wo: "Familienunternehmen, Süddeutschland",
+    ausgangslage: "Zwei dringende Stellen in Vertrieb und Einkauf. Recruiting lief neben dem Tagesgeschäft, Bewerbungen kamen auf drei Wegen herein.",
+    ergebnis: "118 Bewerbungen gesichtet, beide Verträge nach acht Wochen unterschrieben. 72 Beratungsstunden, kein Vermittlerhonorar.",
+    bleibt: "Portal, Ablauf und Talentpool laufen beim Betrieb weiter. Stellen in der Fertigung schreibt er seither selbst aus.",
+    artikel: { text: "Zum Praxisfall", href: "/blog/zwei-stellen-in-acht-wochen-besetzt/" }
+  },
+  {
     id: "besetzungen", rubrik: "Verantwortung übernehmen", tag: "Recruiting",
     titel: "Schlüsselpositionen in Wochen statt Monaten",
     wo: "Mehrere KMU, DACH",
@@ -142,8 +151,8 @@ const rubriken = ["Verantwortung übernehmen", "Daten in Arbeit verwandeln", "Wi
           <div class="zwei" style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:20px">
             <div>
               <p style="color:var(--soft);font-size:15.5px"><strong style="color:var(--ink)">Ausgangslage.</strong> {c.ausgangslage}</p>
-              <p style="color:var(--soft);font-size:15.5px;margin-top:12px"><strong style="color:var(--ink)">Auftrag.</strong> {c.auftrag}</p>
-              <p style="color:var(--soft);font-size:15.5px;margin-top:12px"><strong style="color:var(--ink)">Eingriff.</strong> {c.eingriff}</p>
+              {c.auftrag && <p style="color:var(--soft);font-size:15.5px;margin-top:12px"><strong style="color:var(--ink)">Auftrag.</strong> {c.auftrag}</p>}
+              {c.eingriff && <p style="color:var(--soft);font-size:15.5px;margin-top:12px"><strong style="color:var(--ink)">Eingriff.</strong> {c.eingriff}</p>}
             </div>
             <div>
               <p style="color:var(--soft);font-size:15.5px"><strong style="color:var(--ink)">Ergebnis.</strong> {c.ergebnis}</p>

@@ -47,6 +47,7 @@ Mitarbeitern im Haus, dazu ein eingespieltes Netzwerk aus Freelancern nach Bedar
 - [Datenmigration im KMU: zwei Praxisfälle – und warum das Format entscheidet](https://schattel.at/blog/datenmigration-kmu-praxisbericht/): Doppel-Praxisbericht – ERP-Stammdaten nach DATEV und Lieferantenkataloge nach Shopify; KI für Duplikate und Verifikation, deterministische Skripte fürs Rechnen, Importformate als letzter Meter.
 - [Erklärvideo mit KI per One-Shot: 58 Sekunden Film aus einem Auftrag](https://schattel.at/blog/erklaervideo-ki-one-shot/): Ein Auftrag an Claude Code, rund 50 Minuten Bauzeit, 58 Sekunden Film ohne fremde Bild- oder Musikrechte – wie das Erklärvideo entstand, was der One-Shot nicht liefert, dazu amtliche Zahlen und eine eigene Trendfortschreibung zu KI in KMU in Österreich und Deutschland bis 2031.
 - [KI-Recruiter Jack & Jill: Wenn zwei KIs die Bewerbung ersetzen](https://schattel.at/blog/ki-recruiter-jack-and-jill/): Bei Jack & Jill stimmen sich zwei KI-Agenten ab – ohne Bewerbung. Wie das funktioniert, was fehlt und was es für die Personalsuche im KMU bedeutet.
+- [Zwei Stellen in acht Wochen besetzt – und das Recruiting an den Betrieb übergeben](https://schattel.at/blog/zwei-stellen-in-acht-wochen-besetzt/): Praxisfall Recruiting mit System – zwei Stellen in Vertrieb und Einkauf, alle Bewerbungen in einem Portal zusammengeführt, 118 Bewerbungen, beide Verträge nach acht Wochen unterschrieben, 72 Beratungsstunden, kein Vermittlerhonorar; nach sieben Wochen an die kaufmännische Leitung übergeben.
 
 ## Kernseiten
 

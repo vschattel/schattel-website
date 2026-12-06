@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { frontmatter as fmZweiStellen } from "./blog/zwei-stellen-in-acht-wochen-besetzt.md";
 import { frontmatter as fmPraxis } from "./blog/stelle-besetzen-ohne-personalvermittler.md";
 import { frontmatter as fmJack } from "./blog/ki-recruiter-jack-and-jill.md";
 const cal = "https://calendly.com/volkerschattel/schattel-at-erstberatung";
@@ -134,7 +135,11 @@ const faq = [
 <section style="padding-top:0">
   <div class="wrap" style="max-width:860px">
     <h2>Aus der <span class="em">Praxis</span></h2>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));margin-top:22px">
+    <div class="grid" style="grid-template-columns:1fr;margin-top:22px">
+      <a class="karte" href="/blog/zwei-stellen-in-acht-wochen-besetzt/" style="text-decoration:none">
+        <strong style="font-size:17px;line-height:1.3;display:block">{fmZweiStellen.title}</strong>
+        <p style="color:var(--soft);margin-top:8px;font-size:15px">{fmZweiStellen.description}</p>
+      </a>
       <a class="karte" href="/blog/stelle-besetzen-ohne-personalvermittler/" style="text-decoration:none">
         <strong style="font-size:17px;line-height:1.3;display:block">{fmPraxis.title}</strong>
         <p style="color:var(--soft);margin-top:8px;font-size:15px">{fmPraxis.description}</p>
