@@ -38,6 +38,15 @@ const hasOwnImage = Boolean(frontmatter.ogImage);
     uploadDate: frontmatter.video.uploadDate,
     duration: frontmatter.video.duration
   })} />}
+  {frontmatter.faq && <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: frontmatter.faq.map((q) => ({
+      "@type": "Question",
+      name: q.frage,
+      acceptedAnswer: { "@type": "Answer", text: q.antwort }
+    }))
+  })} />}
   <section>
     <article class="wrap" style="max-width:760px">
       <div class="kicker">{frontmatter.kategorie}</div>
