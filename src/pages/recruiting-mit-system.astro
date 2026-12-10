@@ -1,5 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import IconZeile from "../components/IconZeile.astro";
+import SchaubildUebergabe from "../components/SchaubildUebergabe.astro";
 import { frontmatter as fmZweiStellen } from "./blog/zwei-stellen-in-acht-wochen-besetzt.md";
 import { frontmatter as fmPraxis } from "./blog/stelle-besetzen-ohne-personalvermittler.md";
 import { frontmatter as fmJack } from "./blog/ki-recruiter-jack-and-jill.md";
@@ -78,9 +81,10 @@ const faq = [
     <h2>So läuft <span class="em">Recruiting mit System</span></h2>
     <div class="liste stapel" style="margin-top:20px">
       <div class="zeile"><h3>Schritt 1 – Übernehmen (Woche 1)</h3><span style="color:var(--soft);font-size:15px">Wir schneiden die Stelle so zu, wie der Betrieb sie in drei Jahren braucht, prüfen das Gehalt im Markt und im Haus und richten ein schlankes Bewerbermanagement ein – oder arbeiten mit Ihrem, wenn es eines gibt. Dann schreiben wir aus: Website, Google-Jobsuche, die kostenlosen Jobplattformen, bei Bedarf bezahlte Kanäle.</span></div>
-      <div class="zeile"><h3>Schritt 2 – Besetzen (Woche 2 bis zur Zusage)</h3><span style="color:var(--soft);font-size:15px">Wir sichten jede Bewerbung, reagieren auf die stärksten binnen 24 Stunden, führen die ersten Gespräche und stellen Ihnen die Passenden vor – mit einer Übersicht, die die Entscheidung in einem Termin möglich macht. Gehaltsgespräch und Angebot bereiten wir vor.</span></div>
+      <div class="zeile"><h3>Schritt 2 – Besetzen (Woche 2 bis zur Zusage)</h3><span style="color:var(--soft);font-size:15px">Wir sichten jede Bewerbung, reagieren auf die stärksten binnen 24 Stunden, führen die ersten Gespräche und stellen Ihnen die Passenden in einem gemeinsamen Videotermin vor – mit einer Übersicht, die den Vergleich leicht macht. Danach folgen ein bis zwei Termine bei Ihnen vor Ort. Gehaltsgespräch und Angebot bereiten wir vor.</span></div>
       <div class="zeile"><h3>Schritt 3 – Übergeben (sobald Luft ist)</h3><span style="color:var(--soft);font-size:15px">Vorlagen, Absagen, Karriereseite und Initiativbewerbungen laufen über das System weiter. Ihre Führungskräfte übernehmen eine aktive Rolle: Wir bereiten sie auf Bewerbungsgespräche vor und sitzen bei den ersten dabei – bis sie sie sicher selbst führen.</span></div>
     </div>
+    <SchaubildUebergabe />
     <p style="margin-top:20px;font-size:14px;color:var(--soft)">KI nutzen wir für Marktdaten, Texte und Übersichten. Gespräche, Einschätzung und Entscheidung bleiben bei Menschen.</p>
   </div>
 </section>
@@ -88,7 +92,13 @@ const faq = [
 <section style="padding-top:0">
   <div class="wrap" style="max-width:860px">
     <h2>Was es <span class="em">kostet</span></h2>
-    <p style="margin-top:14px">Abgerechnet wird nach Aufwand, monatlich mit Stundennachweis – Sie zahlen, was gebraucht wird, und nichts, was Ihr Team selbst erledigt. Auf Wunsch vereinbaren wir einen Festpreis je Stelle mit drei Monaten Nachbesetzungsgarantie: Geht die neue Person in den ersten drei Monaten, besetzen wir ohne weiteres Honorar nach. Die Zahl nennen wir im Gespräch, sobald wir Stelle und Ausgangslage kennen.</p>
+    <IconZeile titel="So rechnen wir ab" punkte={[
+      { icon: "uhr", text: "Nach Aufwand, mit Stundennachweis" },
+      { icon: "schild", text: "Festpreis mit Nachbesetzungsgarantie auf Wunsch" },
+      { icon: "prozent", text: "Keine Vermittlungsprovision" },
+      { icon: "muenzen", text: "Bewerbermanagement unter 50 € im Monat" },
+    ]} />
+    <p style="margin-top:18px">Abgerechnet wird nach Aufwand, monatlich mit Stundennachweis – Sie zahlen, was gebraucht wird, und nichts, was Ihr Team selbst erledigt. Auf Wunsch vereinbaren wir einen Festpreis je Stelle mit drei Monaten Nachbesetzungsgarantie: Geht die neue Person in den ersten drei Monaten, besetzen wir ohne weiteres Honorar nach. Die Zahl nennen wir im Gespräch, sobald wir Stelle und Ausgangslage kennen.</p>
     <p style="margin-top:14px;color:var(--soft)">Das Bewerbermanagement kostet unter 50 € im Monat und läuft direkt über Ihren Betrieb. Eine Vermittlungsprovision gibt es nicht. Zur Einordnung: Personalvermittlung kostet in Deutschland meist 20 bis 30 % des Jahresbruttos, in Österreich 14 bis 25 % – und hinterlässt kein Recruiting (Stand 10/2026).</p>
   </div>
 </section>
@@ -99,19 +109,19 @@ const faq = [
     <div class="zwei" style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:20px">
       <div>
         <h3>Passt</h3>
-        <ul style="padding-left:20px;margin-top:10px;color:var(--soft);font-size:15.5px;line-height:1.6">
-          <li style="margin-bottom:10px">Betriebe mit 10 bis 100 Beschäftigten ohne eigene Personalabteilung</li>
-          <li style="margin-bottom:10px">Eine oder mehrere offene Stellen – vom Büro bis zur Fachkraft in Produktion und Technik, vom Freelancer bis zur Führungsebene</li>
-          <li>Entscheider, die binnen Tagen Gespräche führen und entscheiden</li>
+        <ul class="passt" style="margin-top:12px;color:var(--soft);font-size:15.5px;line-height:1.6">
+          <li style="margin-bottom:10px"><Icon name="haken" /><span>Betriebe mit 10 bis 100 Beschäftigten ohne eigene Personalabteilung</span></li>
+          <li style="margin-bottom:10px"><Icon name="haken" /><span>Eine oder mehrere offene Stellen – vom Büro bis zur Fachkraft in Produktion und Technik, vom Freelancer bis zur Führungsebene</span></li>
+          <li><Icon name="haken" /><span>Entscheider, die binnen Tagen Gespräche führen und entscheiden</span></li>
         </ul>
       </div>
       <div>
         <h3>Passt nicht</h3>
-        <ul style="padding-left:20px;margin-top:10px;color:var(--soft);font-size:15.5px;line-height:1.6">
-          <li style="margin-bottom:10px">Personaldienstleister und Zeitarbeit</li>
-          <li style="margin-bottom:10px">Konzerne mit eigener Recruiting-Abteilung</li>
-          <li style="margin-bottom:10px">Betriebe, in denen jede Entscheidung drei Wochen liegt – dann besetzt auch der beste Prozess nicht, und das sagen wir vorher</li>
-          <li>Sehr seltene Spezialisten, die nur über aktive Ansprache zu finden sind – dann ist ein Personalberater manchmal der bessere Weg, auch das sagen wir</li>
+        <ul class="passt nicht" style="margin-top:12px;color:var(--soft);font-size:15.5px;line-height:1.6">
+          <li style="margin-bottom:10px"><Icon name="kreuz" /><span>Personaldienstleister und Zeitarbeit</span></li>
+          <li style="margin-bottom:10px"><Icon name="kreuz" /><span>Konzerne mit eigener Recruiting-Abteilung</span></li>
+          <li style="margin-bottom:10px"><Icon name="kreuz" /><span>Betriebe, in denen jede Entscheidung drei Wochen liegt – dann besetzt auch der beste Prozess nicht, und das sagen wir vorher</span></li>
+          <li><Icon name="kreuz" /><span>Sehr seltene Spezialisten, die nur über aktive Ansprache zu finden sind – dann ist ein Personalberater manchmal der bessere Weg, auch das sagen wir</span></li>
         </ul>
       </div>
     </div>
@@ -161,4 +171,10 @@ const faq = [
   </div>
 </section>
 
+<style>
+.passt{list-style:none;padding:0}
+.passt li{display:flex;gap:12px;align-items:flex-start}
+.passt :global(.ic){margin-top:1px}
+.passt.nicht :global(.ic){stroke:var(--soft)}
+</style>
 </Base>

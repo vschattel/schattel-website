@@ -1,0 +1,44 @@
+---
+// Schaubild „Dasselbe Muster in jedem Projekt“ (Startseite, Abschnitt Projekte):
+// Aufgabe rein, wir übernehmen, laufendes System raus und Menschen, die es weitertragen.
+// Wortlaut aus Hero, Leistungsfeldern und Projekt-Einleitung – ändert sich dort etwas, hier nachziehen.
+// Titel ohne Kursiv-Akzent, weil die Abschnitts-Überschrift ihn schon trägt.
+import Icon from "./Icon.astro";
+---
+<div class="karte monat">
+  <h3 class="monat-titel">Dasselbe Muster in jedem Projekt</h3>
+  <div class="muster">
+    <div class="knoten"><span class="rolle">Ihr Betrieb</span><strong>Aufgabe rein</strong><span class="klein">offene Stellen, wiederkehrende Arbeit, Zahlen ohne Steuerung</span></div>
+    <svg class="pfeil" viewBox="0 0 44 16" aria-hidden="true"><path d="M2 8h38M33 3l7 5-7 5"/></svg>
+    <div class="knoten wir"><img src="/assets/zeichen-schattel-negativ.svg" alt="" width="26" height="28" /><strong>Wir übernehmen</strong><span class="klein">in Ihren Systemen – remote, dokumentiert, messbar</span></div>
+    <svg class="pfeil" viewBox="0 0 44 16" aria-hidden="true"><path d="M2 8h38M33 3l7 5-7 5"/></svg>
+    <ul class="stellen">
+      <li><Icon name="lauf" /><span><strong>Laufendes System raus</strong>Werkzeug und Prozess bleiben im Haus</span></li>
+      <li><Icon name="team" /><span><strong>Menschen, die es weitertragen</strong>am Ende intern übergeben</span></li>
+    </ul>
+  </div>
+</div>
+<style>
+.monat{margin-top:26px;padding:34px}
+.monat-titel{font-size:clamp(21px,2.4vw,26px);line-height:1.2;letter-spacing:-.01em;margin:0 0 24px}
+.muster{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1.25fr);column-gap:14px;row-gap:12px;align-items:center}
+.knoten{min-height:150px;background:#fff;border:1.5px solid var(--ink);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;justify-content:center}
+.knoten .rolle{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.knoten strong{display:block;font-size:18px;font-weight:650;line-height:1.25;margin-top:6px}
+.knoten .klein{display:block;font-size:14px;line-height:1.45;color:var(--soft);margin-top:6px}
+.knoten.wir{background:var(--dunkel);border-color:var(--dunkel);color:#fff}
+.knoten.wir img{width:26px;height:auto;margin-bottom:6px}
+.knoten.wir .klein{color:#C9C5BB}
+.pfeil{width:40px;height:16px;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.stellen{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.stellen li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:14px;line-height:1.45;color:var(--soft)}
+.stellen strong{display:block;font-size:16px;font-weight:650;color:var(--ink)}
+@media(max-width:900px){
+.muster{grid-template-columns:1fr;row-gap:14px}
+.knoten{min-height:0}
+.pfeil{transform:rotate(90deg);margin:0 auto}
+}
+@media(max-width:520px){
+.monat{padding:24px 20px}
+}
+</style>

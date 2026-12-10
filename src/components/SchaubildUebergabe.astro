@@ -1,0 +1,63 @@
+---
+// Schaubild „Wer das Recruiting trägt“ (Seite Recruiting mit System): drei Phasen, zwei Bahnen.
+// Zeigt die Übergabe: erst tragen wir, am Ende führt das Team des Kunden selbst.
+// Wortlaut aus den drei Schritten der Seite – ändert sich dort etwas, hier nachziehen.
+// Titel ohne Kursiv-Akzent, weil die Abschnitts-Überschrift ihn schon trägt.
+---
+<div class="karte monat">
+  <h3 class="monat-titel">Wer das Recruiting trägt</h3>
+  <div class="bahn">
+    <span class="lane l-wir">Wir</span>
+    <span class="lane l-team">Ihr Team</span>
+
+    <div class="kopf p1"><span class="zeit">Woche 1</span><strong>Übernehmen</strong></div>
+    <div class="zelle wir p1"><span class="wer">Wir</span>Stelle zuschneiden, Gehalt prüfen, ausschreiben</div>
+    <div class="zelle team leer p1" aria-hidden="true"></div>
+
+    <div class="kopf p2"><span class="zeit">Woche 2 bis zur Zusage</span><strong>Besetzen</strong></div>
+    <div class="zelle wir p2"><span class="wer">Wir</span>Bewerbungen sichten, erste Gespräche führen, Passende vorstellen</div>
+    <div class="zelle team p2"><span class="wer">Ihr Team</span><span class="teil">gemeinsamer Videotermin mit den Passenden</span><span class="teil">danach ein bis zwei Termine vor Ort</span></div>
+
+    <div class="kopf p3"><span class="zeit">sobald Luft ist</span><strong>Übergeben</strong></div>
+    <div class="zelle wir begleit p3"><span class="wer">Wir</span>bereiten Ihre Führungskräfte vor, sitzen bei den ersten Gesprächen dabei</div>
+    <div class="zelle team stark p3"><span class="wer">Ihr Team</span>führt die Gespräche selbst, das System läuft weiter</div>
+  </div>
+</div>
+<style>
+.monat{margin-top:26px;padding:34px}
+.monat-titel{font-size:clamp(21px,2.4vw,26px);line-height:1.2;letter-spacing:-.01em;margin:0 0 22px}
+.bahn{display:grid;grid-template-columns:76px repeat(3,minmax(0,1fr));row-gap:10px;column-gap:0;align-items:stretch}
+.lane{grid-column:1;align-self:center;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.l-wir{grid-row:2}
+.l-team{grid-row:3}
+.p1{grid-column:2}
+.p2{grid-column:3}
+.p3{grid-column:4}
+.kopf{grid-row:1;padding:0 20px 4px}
+.kopf .zeit{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.kopf strong{display:block;font-size:17px;font-weight:650;margin-top:2px}
+.zelle{margin:0 4px;padding:14px 16px;min-height:92px;border-radius:var(--radius);border:1.5px solid var(--ink);font-size:14px;line-height:1.45;display:flex;flex-direction:column;justify-content:center}
+.zelle .wer{display:none}
+.zelle .teil+.teil{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.zelle.wir{grid-row:2;background:var(--dunkel);border-color:var(--dunkel);color:#fff}
+.zelle.wir.p1{margin-right:0;border-radius:var(--radius) 0 0 var(--radius)}
+.zelle.wir.p2{margin-left:0;border-radius:0 var(--radius) var(--radius) 0;border-left-color:var(--soft)}
+.zelle.wir.begleit{background:transparent;border-style:dashed;border-color:var(--ink);color:var(--ink)}
+.zelle.team{grid-row:3;background:#fff}
+.zelle.team.leer{background:transparent;border-color:transparent;position:relative}
+.zelle.team.leer::after{content:"";position:absolute;left:12px;right:12px;top:50%;border-top:1.5px dotted #C9C5BB}
+.zelle.team.stark{background:var(--accent-soft);border-color:var(--accent);font-weight:600}
+@media(max-width:760px){
+.bahn{grid-template-columns:1fr;row-gap:8px}
+.bahn>.kopf,.bahn>.zelle{grid-column:auto;grid-row:auto}
+.lane,.zelle.team.leer{display:none}
+.kopf{margin-top:12px;padding:0 4px 2px}
+.kopf.p1{margin-top:0}
+.zelle{margin:0;min-height:0}
+.zelle.wir.p1,.zelle.wir.p2{margin:0;border-radius:var(--radius);border-left-color:var(--dunkel)}
+.zelle .wer{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px;opacity:.7}
+}
+@media(max-width:520px){
+.monat{padding:24px 20px}
+}
+</style>

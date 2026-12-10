@@ -30,6 +30,12 @@ gemeinsames Dach-Designsystem.
 - Karten-Raster nur für vergleichbare Angebote – sonst Haarlinien-Listen (`.liste`).
 - Fotos schwarz-weiß über die CSS-Klasse `.sw`; keine Stock-Fotos, keine generischen
   Illustrationen – lieber kein Bild.
+- Bild-Ebene (seit 12/2026): Bilder sind Belege. Icons und Schaubilder nur, wenn sie erklären
+  oder ordnen – keine Deko. Bausteine in `src/components/`: `Icon.astro` (derselbe Icon-Satz wie
+  auf lohnlotsen.at; neue Icons nur dort ergänzen, nie in Seiten zeichnen), `IconZeile.astro`,
+  `SchaubildMuster.astro`, `SchaubildUebergabe.astro`.
+- Schaubilder nur mit Worten, die schon auf der Seite stehen – ändert sich der Seitentext, das
+  Schaubild nachziehen. Schaubild-Titel ohne `.em`, wenn die Abschnitts-Überschrift ihn trägt.
 - Jede Seite: genau ein primärer CTA (Erstgespräch), beliebig viele sekundäre.
 
 ### Marke
