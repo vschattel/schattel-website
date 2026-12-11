@@ -83,6 +83,11 @@ const hasOwnImage = Boolean(frontmatter.ogImage);
     .prosa a { color: var(--accent-text); }
     .prosa blockquote { border-left: 2px solid var(--accent); padding-left: 18px; color: var(--soft); font-family: var(--serif); font-style: italic; font-size: 19px; }
     .prosa img { max-width: 100%; height: auto; border-radius: var(--radius); }
+    @media (max-width: 820px) {
+      .prosa figure { overflow-x: auto; }
+      .prosa figure img { width: 100%; min-width: 860px; max-width: none; display: block; }
+      .prosa figure figcaption { position: sticky; left: 0; }
+    }
     .prosa table { width: 100%; border-collapse: collapse; font-size: 15px; margin-bottom: 16px; }
     .prosa th, .prosa td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
     .tabelle-scroll { overflow-x: auto; max-width: 100%; margin-bottom: 16px; }
