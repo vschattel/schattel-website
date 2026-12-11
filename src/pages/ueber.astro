@@ -1,5 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+import IconZeile from "../components/IconZeile.astro";
 const cal = "https://calendly.com/volkerschattel/schattel-at-erstberatung";
 ---
 <Base title="Über uns: Wer hier übernimmt | Schattel" description="Mag. Volker Schattel: 20 Jahre HR, Controlling und Restrukturierung – kombiniert mit konsequentem KI-Einsatz. Remote im DACH-Raum, klein im Kern.">
@@ -13,10 +15,17 @@ const cal = "https://calendly.com/volkerschattel/schattel-at-erstberatung";
       <p style="color:var(--soft);margin-top:18px">Die zweite Hälfte des Hauses ist Technik. Die KI-Werkzeuge entstehen im Haus: eigene Mitarbeiter entwickeln und betreiben sie – vom Buchhaltungs-Agenten bis zum Ausschreibungs-Radar. Nichts davon ist zugekauft; was wir einsetzen, läuft zuerst im eigenen Betrieb. Dahinter steht ein eingespieltes Netzwerk aus Freelancern, das jedes Mandat um genau die Spezialisten ergänzt, die es braucht.</p>
       <p style="color:var(--soft);margin-top:14px">Wir arbeiten remote – aus Überzeugung. Wer digital arbeiten will, bekommt kurze Wege, dokumentierte Ergebnisse und Werkzeuge statt Anwesenheit. Wer tägliche Präsenz vor Ort braucht, ist bei uns nicht richtig – das sagen wir lieber vorher als nachher.</p>
     </div>
-    <figure style="margin:0">
-      <img class="foto sw" src="/assets/volker-2.jpg" alt="Mag. Volker Schattel" style="background:#fff;border:1px solid var(--line);padding:14px" />
-      <figcaption style="font-size:13px;color:var(--soft);padding:12px 6px 0">Mag. Volker Schattel</figcaption>
-    </figure>
+    <div>
+      <figure style="margin:0">
+        <img class="foto sw" src="/assets/volker-2.jpg" alt="Mag. Volker Schattel" style="background:#fff;border:1px solid var(--line);padding:14px" />
+        <figcaption style="font-size:13px;color:var(--soft);padding:12px 6px 0">Mag. Volker Schattel</figcaption>
+      </figure>
+      <IconZeile titel="Abschlüsse" punkte={[
+        { icon: "bn", text: "Personalverrechnung (WKO)" },
+        { icon: "kurve", text: "Controlling (IHK)" },
+        { icon: "team", text: "Personalmanagement (MCI)" },
+      ]} />
+    </div>
   </div>
 </section>
 
@@ -27,10 +36,10 @@ const cal = "https://calendly.com/volkerschattel/schattel-at-erstberatung";
       <h2>So arbeiten <span class="em">wir</span></h2>
     </div>
     <div class="liste">
-      <div class="zeile"><h3 style="font-size:17px">Wir setzen uns in Ihre Systeme</h3><span style="color:var(--soft);font-size:15px">kein Papier über den Zaun</span></div>
-      <div class="zeile"><h3 style="font-size:17px">KI arbeitet, Menschen entscheiden</h3><span style="color:var(--soft);font-size:15px">jede Freigabe bleibt beim Verantwortlichen</span></div>
-      <div class="zeile"><h3 style="font-size:17px">Alles dokumentiert</h3><span style="color:var(--soft);font-size:15px">nachvollziehbar statt Kopf-Monopol</span></div>
-      <div class="zeile"><h3 style="font-size:17px">Ehrliche Qualifizierung</h3><span style="color:var(--soft);font-size:15px">wir sagen auch, wenn wir nicht passen</span></div>
+      <div class="zeile"><h3 class="feld" style="font-size:17px"><Icon name="stapel" />Wir setzen uns in Ihre Systeme</h3><span style="color:var(--soft);font-size:15px">kein Papier über den Zaun</span></div>
+      <div class="zeile"><h3 class="feld" style="font-size:17px"><Icon name="ki" />KI arbeitet, Menschen entscheiden</h3><span style="color:var(--soft);font-size:15px">jede Freigabe bleibt beim Verantwortlichen</span></div>
+      <div class="zeile"><h3 class="feld" style="font-size:17px"><Icon name="dok" />Alles dokumentiert</h3><span style="color:var(--soft);font-size:15px">nachvollziehbar statt Kopf-Monopol</span></div>
+      <div class="zeile"><h3 class="feld" style="font-size:17px"><Icon name="haken" />Ehrliche Qualifizierung</h3><span style="color:var(--soft);font-size:15px">wir sagen auch, wenn wir nicht passen</span></div>
     </div>
   </div>
 </section>
@@ -49,4 +58,7 @@ const cal = "https://calendly.com/volkerschattel/schattel-at-erstberatung";
   </div>
 </section>
 
+<style>
+.feld{display:flex;align-items:center;gap:10px}
+</style>
 </Base>
